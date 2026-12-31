@@ -16,7 +16,7 @@ class MyBigNumber:
             else:
                 cal=int(stn1[-i])+int(stn2[-i])+remember
             remember=cal//10
-            s=str((cal%10))+sum
+            s=str((cal%10))+s
             logging.info(f"Step {i}: calculate={cal}, remember={remember}, sum={s}")
         if remember>0:
             s=str(remember)+s
