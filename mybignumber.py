@@ -12,7 +12,7 @@ class MyBigNumber:
             else:
                 cal=int(stn1[-i])+int(stn2[-i])+remember
             remember=cal//10
-            sum+=str((cal%10))+sum
+            sum=str((cal%10))+sum
         if remember>0:
             sum=str(remember)+sum
         return sum
