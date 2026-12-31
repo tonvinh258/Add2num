@@ -3,9 +3,9 @@ import logging
 logging.basicConfig(level=logging.INFO)
 
 class MyBigNumber:
-    def num(self, stn1: str, stn2: str) -> str:
+    def sum(self, stn1: str, stn2: str) -> str:
         a = max(len(stn1), len(stn2))
-        sum=""
+        s=""
         remember=0
         cal=0
         for i in range(1,a+1):
@@ -16,8 +16,8 @@ class MyBigNumber:
             else:
                 cal=int(stn1[-i])+int(stn2[-i])+remember
             remember=cal//10
-            sum=str((cal%10))+sum
-            logging.info(f"Step {i}: calculate={cal}, remember={remember}, sum={sum}")
+            s=str((cal%10))+sum
+            logging.info(f"Step {i}: calculate={cal}, remember={remember}, sum={s}")
         if remember>0:
-            sum=str(remember)+sum
-        return sum
+            s=str(remember)+s
+        return s
