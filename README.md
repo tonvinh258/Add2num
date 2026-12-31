@@ -17,7 +17,7 @@ Expected output: 2131
 
 # Thuật toán
 - Check max length của 2 string
-- Traverse hai string từ trái sang phải
+- Traverse hai string từ phải sang trái
 - Convert char thành digit
 - Cộng hai digit
 - Lấy kết quả bước trước chia 10 lấy phần nguyên để nhớ sang vòng lặp tiếp theo
